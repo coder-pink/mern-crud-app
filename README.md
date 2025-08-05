@@ -9,6 +9,12 @@ A professional-level full-stack MERN application with:
 
 ---
 
+# ScreenShots
+
+<img width="1920" height="1780" alt="FireShot Capture 048 - Vite + React -  localhost" src="https://github.com/user-attachments/assets/e60822c3-63c0-4384-99e8-9bffa8c586ea" />
+
+<img width="1920" height="1518" alt="FireShot Capture 049 - Vite + React -  localhost" src="https://github.com/user-attachments/assets/7706fd5e-d78a-41a9-ad92-7bef4b2de277" />
+
 ## 🔧 Tech Stack
 
 | Layer     | Tech                                         |
@@ -21,25 +27,8 @@ A professional-level full-stack MERN application with:
 ---
 
 ## 📁 Project Structure
-
-mern-crud-app/
-├── backend/
-│ ├── config/ # DB configs (Mongo + MySQL)
-│ ├── controllers/ # Auth, Product, Order logic
-│ ├── models/ # Mongoose models
-│ ├── routes/ # Express routes
-│ └── server.js # Main Express server
-│
-├── frontend/
-│ ├── src/
-│ │ ├── api/ # Axios/fetch utilities
-│ │ ├── components/ # QuoteCard, ExchangeRateCard
-│ │ ├── pages/ # ProductList, ProductForm
-│ │ ├── redux/ # Redux store & slice
-│ │ └── App.js # Root app
-│ └── public/
-
-
+ 
+<pre> mern-crud-app/ ├── backend/ │ ├── config/ # DB configs (MongoDB + MySQL) │ ├── controllers/ # Auth, Product, Order logic │ ├── models/ # Mongoose models │ ├── routes/ # Express routes │ ├── tests/ # Jest + Supertest backend tests │ └── server.js # Main Express server │ ├── frontend/ │ ├── public/ # Static files │ └── src/ │ ├── api/ # Axios/fetch utilities │ ├── components/ # QuoteCard, ExchangeRateCard │ ├── pages/ # ProductList, ProductForm │ ├── redux/ # Redux store & slice │ └── App.js # Root app │ ├── .gitignore ├── README.md </pre>
 
 
 ## 🧪 Features by Section
